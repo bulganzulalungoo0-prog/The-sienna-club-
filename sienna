@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE SIENNA CLUB — Online Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Дээд цэс (Header) -->
+    <header>
+        <div class="brand-area">
+            <img src="IMG_3679.jpg
+" alt="THE SIENNA CLUB logo" class="header-logo">
+            <span class="brand-text">THE <span class="script-word">Sienna</span> CLUB</span>
+        </div>
+        <nav>
+            <a href="#home">Нүүр</a>
+            <a href="#products">Хувцаснууд</a>
+            <a href="#about">Бидний тухай</a>
+            <a href="#contact">Захиалга</a>
+        </nav>
+    </header>
+
+    <!-- Нүүр хэсэг (Hero) -->
+<section id="home" class="hero-section">
+  <div class="hero-content">
+    <img src="./IMG_3692.jpg" alt="The Sienna Club" class="hero-img" />
+    <p>Загварлаг гадуур хувцас болон өдөр тутмын тав тухтай цуглуулга</p>
+    <a href="#products" class="btn">Бараа үзэх</a>
+  </div>
+</section>
+
+    <!-- Бүтээгдэхүүний жагсаалт -->
+    <section id="products" class="products-section">
+        <h2 class="section-title">Шинэ цуглуулга</h2>
+
+        <div class="product-grid">
+            <!-- Бараа 1 -->
+            <div class="product-card">
+                <img src="IMG_3680.jpg
+" alt="ARISEISM Outerwear үслэг захтай хүрэм">
+                <span class="badge">Захиалгаар 7–14 хоногт</span>
+                <h3>ARISEISM Outerwear</h3>
+                <p class="desc">Үслэг захтай загварлаг хүрэм</p>
+                <p class="price">DM to order</p>
+                <button class="buy-btn">Сагсанд хийх</button>
+            </div>
+
+            <!-- Бараа 2 -->
+            <div class="product-card">
+                <img src="IMG_3681.jpg
+" alt="ARISEISM Outerwear бүстэй пальто">
+                <span class="badge">Захиалгаар 7–14 хоногт</span>
+                <h3>ARISEISM Outerwear (Бүстэй)</h3>
+                <p class="desc">Сонгодог хар саарал пальто</p>
+                <p class="price">225,000₮</p>
+                <button class="buy-btn">Сагсанд хийх</button>
+            </div>
+
+            <!-- Бараа 3 -->
+            <div class="product-card">
+                <img src="IMG_3684.jpg
+" alt="Straight Sweatpants">
+                <span class="badge">XS – L • Cotton</span>
+                <h3>Straight Sweatpants</h3>
+                <p class="desc">Soft comfort, everyday • Turquoise</p>
+                <p class="price">79,000₮</p>
+                <button class="buy-btn">Сагсанд хийх</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Бидний тухай -->
+    <section id="about" class="about-section">
+        <h2 class="section-title">Бидний тухай</h2>
+        <p>THE SIENNA CLUB нь эмэгтэйчүүдэд зориулсан чанартай гадуур хувцас, өдөр тутмын сул загварын өмд болон загварлаг хослолуудыг хүргэдэг онлайн дэлгүүр юм.</p>
+    </section>
+
+    <!-- Доод хэсэг (Footer) -->
+    <footer id="contact">
+        <img src="IMG_3679.jpg" alt="THE SIENNA CLUB" class="footer-logo-img">
+        <p class="footer-handle">@the.sienna.club • DM to order</p>
+        <p class="copyright">© 2026 THE SIENNA CLUB. Бүх эрх хуулиар хамгаалагдсан.</p>
+    </footer>
+
+</body>
+</html>
